@@ -1,0 +1,97 @@
+{
+  "ftp": {
+    "host": "ftp.mtps.gov.br",
+    "port": 21,
+    "remote_dir": "/pdet/microdados/RAIS/2017/",
+    "filename": "PB2017.7z",
+    "username": "anonymous",
+    "password": "",
+    "passive_mode": true,
+    "encoding": "latin-1",
+    "timeout_seconds": 60,
+    "max_retries": 3,
+    "retry_delay_seconds": 5.0,
+    "backoff_factor": 2.0,
+    "chunk_size_bytes": 65536
+  },
+  "layout": {
+    "remote_dir": "/pdet/microdados/RAIS/Layouts/vínculos/",
+    "target_year": 2017,
+    "filename": null,
+    "preferred_extensions": [".xlsx", ".xls", ".csv", ".pdf", ".7z"]
+  },
+  "processing": {
+    "raw_archive_filename": "PB2017.7z",
+    "raw_encoding": "latin-1",
+    "delimiter": ";",
+    "decimal": ",",
+    "chunksize": 100000,
+    "output_filename": "rais_pb_2017_processed.csv",
+    "active_bond_value": 1,
+    "min_age": 18,
+    "max_age": 65,
+    "min_salary": 937.0,
+    "clip_negative_experience": true,
+    "drop_unidentified_race": false,
+    "column_mapping": {
+      "Vl Remun Média Nom": "vl_remun_media_nom",
+      "Idade": "idade",
+      "Escolaridade após 2005": "grau_instr",
+      "Sexo Trabalhador": "sexo_trab",
+      "Raça Cor": "raca_cor",
+      "CBO Ocupação 2002": "cbo_ocupacao_2002",
+      "CNAE 2.0 Classe": "clas_cnae_20",
+      "Tamanho Estabelecimento": "tamestab",
+      "Vínculo Ativo 31/12": "vinculo_ativo_3112",
+      "Município": "municipio"
+    },
+    "anos_estudo_map": {
+      "1": 0,
+      "2": 3,
+      "3": 5,
+      "4": 7,
+      "5": 9,
+      "6": 10,
+      "7": 12,
+      "8": 14,
+      "9": 16,
+      "10": 18,
+      "11": 20
+    },
+    "tamestab_groups": {
+      "Micro": [2, 3, 4],
+      "Pequena": [5, 6],
+      "Média": [7, 8],
+      "Grande": [9, 10]
+    }
+  },
+  "eda": {
+    "summary_csv_filename": "resumo_estatistico_sexo_escolaridade.csv",
+    "summary_tex_filename": "resumo_estatistico_sexo_escolaridade.tex",
+    "summary_pdf_filename": "resumo_estatistico_sexo_escolaridade.pdf",
+    "firm_size_plot_filename": "distribuicao_ln_salario_porte_empresa.pdf",
+    "age_earnings_plot_filename": "perfil_idade_rendimento_escolaridade.pdf",
+    "min_age_group_count": 10
+  },
+  "econometrics": {
+    "cluster_col": "municipio",
+    "confidence_level": 0.95,
+    "results_csv_filename": "resultados_regressoes_progressivas.csv",
+    "comparison_md_filename": "tabela_comparativa_modelos.md",
+    "comparison_tex_filename": "tabela_comparativa_modelos.tex",
+    "comparison_pdf_filename": "tabela_comparativa_modelos.pdf",
+    "forest_plot_pdf_filename": "forest_plot_genero_raca_efeitos_fixos.pdf"
+  },
+  "paths": {
+    "raw_data_dir": "data/raw",
+    "layouts_dir": "data/raw/layouts",
+    "processed_data_dir": "data/processed",
+    "outputs_dir": "outputs"
+  },
+  "download": {
+    "overwrite_existing": false
+  },
+  "logging": {
+    "level": "INFO"
+  }
+}

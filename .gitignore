@@ -1,0 +1,38 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Dados brutos e processados volumosos (mantém .gitkeep)
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/layouts/
+data/raw/layouts/*
+!data/raw/layouts/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Saídas geradas
+outputs/*
+!outputs/.gitkeep
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Logs e variáveis de ambiente locais
+*.log
+.env
+
+# IDEs / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+# Leitura de arquivos compactados (.7z) e layout Excel (.xls)
+py7zr==1.0.0
+xlrd==2.0.1
+
+# Manipulação e análise de dados
+pandas==2.2.3
+numpy==1.26.4
+scipy==1.15.3
+
+# Visualização vetorial (.pdf)
+matplotlib==3.10.1
+seaborn==0.13.2
+
+# Estimação econométrica progressiva com efeitos fixos e clusterização
+pyfixest==0.60.0
+statsmodels==0.14.4
